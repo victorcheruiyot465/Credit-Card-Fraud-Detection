@@ -49,3 +49,8 @@ tests/            # schema and imbalance checks
 Fraud detection is an evolving adversarial problem. A production workflow needs delayed-label handling, temporal validation, drift monitoring, investigator feedback, privacy controls, explainability, and a documented false-positive review process. Do not automatically block customers based only on this demo model.
 
 All reported results are generated from synthetic data and should not be presented as real-world business impact.
+
+
+## Interactive dashboard
+
+Start the local dashboard with `streamlit run app.py` after installing `requirements.txt`. The dashboard uses the existing project workflow and clearly labels sample data and model limitations.
